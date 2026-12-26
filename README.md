@@ -1,2 +1,3 @@
 # sistema-estoque-fullstack
-Um sistema de gestão de estoque para trabalho de faculdade e portifólio pessoal
+FACULDADE GRAN (https://faculdade.grancursosonline.com.br/)
+Projeto Disciplina Projeto Integrador
