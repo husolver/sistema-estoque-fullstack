@@ -1,0 +1,17 @@
+# Dependências
+node_modules/
+
+#Segredos (o .env.example pode subir)
+.env
+.env.*
+!.env.example
+
+# Banco SQLite Local
+*.db
+*.db-*
+
+# Imagens enviadas pelo upload
+backend/uploads/
+
+# Material da faculadade (tem dados pessoais)
+*.pdf
