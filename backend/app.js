@@ -14,5 +14,4 @@ app.get('/health', (req,res) => {
 app.listen(PORT, (error) =>{
     if (error) throw error; //ex.: porta já em uso
     console.log(`Servidor rodando em http://localhost:${PORT}`);
-
 });
